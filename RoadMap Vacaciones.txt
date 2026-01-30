@@ -1,0 +1,16 @@
+	Enero-Febrero
+Metas:
+(OBLIGATORIAS)
+*Ver y aprender los principios básicos de Python, HTML, CSS (Opcional JS, tecn. Dev Web).
+*Entender completamente XAMPP, historia, uso y empleo.
+*Bases de datos, MySQL y no SQL.
+*Redes: Parte práctica y teoria básica de instalación.
+
+(RECOMENDABLES)
+*Matemáticas: Repaso para no quedar atrasado.
+*Aprender sobre las materias que se vienen al año, Economia, Prácticas Profesionalizantes, etc.
+
+Al iniciar las clases debo tener:
+*Carpetas nuevas preferiblemente A4, rayadas y cuadriculadas, folios, biblioratos.
+*Caratulas ya realizadas, impresas o dibujadas.
+*Mochila steril, cartuchera de hombre.

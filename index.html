@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mía Rubí</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Página 1: Inicio -->
+    <div id="page1" class="page active">
+        <h1>Mía Rubí</h1>
+        <p class="subtitle">Esta página existe porque había algo que quería decirte,<br>pero no de la forma de siempre.</p>
+        <button class="button" onclick="goToPage(2)">Continuar</button>
+    </div>
+
+    <!-- Página 2: Humor y cercanía -->
+    <div id="page2" class="page hidden">
+        <div class="hearts-animation" id="heartsContainer"></div>
+        <div style="max-width: 600px;">
+            <p>No soy bueno para estas cosas ni para escribir discursos, pero sí para intentar hacer algo distinto cuando alguien importa. Así que pensé en esto. No es perfecto, pero es sincero.</p>
+        </div>
+        <button class="button" onclick="goToPage(3)">Continuar</button>
+    </div>
+
+    <!-- Página 3: Mensaje principal -->
+    <div id="page3" class="page hidden">
+        <div class="message-box">
+            <p>Esto que hice no lo hago para demostrar nada.</p>
+            <p>Lo que escribo acá, Ruru, es porque venimos hablando bastante y la verdad esto significa mucho para mí.</p>
+            <p>Lo que quiero llegar a decirte es que realmente me gustás.</p>
+            <p>Me gusta tu forma de ser, tus chistes, tu manera de hablar conmigo y la confianza que me hiciste tener con vos.</p>
+            <p>Hice esto porque quería decirlo de una forma distinta, de una forma especial,</p>
+            <p>porque así sos vos para mí.</p>
+        </div>
+        <button class="button" onclick="goToPage(4)">Continuar</button>
+    </div>
+
+    <!-- Página 4: Pregunta -->
+    <div id="page4" class="page hidden">
+        <p class="question">Mía Rubí, ¿te gustaría empezar algo entre nosotros?</p>
+        <div class="button-group">
+            <button class="button button-yes" onclick="showResponse('yes')">Sí</button>
+            <button class="button button-no" onclick="showResponse('no')">Prefiero que no</button>
+        </div>
+    </div>
+
+    <!-- Página de respuesta Sí -->
+    <div id="pageResponseYes" class="page hidden">
+        <p class="response-text">No tenés idea de lo feliz que me hacés en este momento. Gracias por darme esta oportunidad.</p>
+        <button class="button" onclick="goToPage(5)">Continuar</button>
+    </div>
+
+    <!-- Página de respuesta No -->
+    <div id="pageResponseNo" class="page hidden">
+        <p class="response-text">Respeto tu decisión y te agradezco por la honestidad. Lo importante es que seguimos siendo quienes somos.</p>
+        <button class="button" onclick="goToPage(5)">Continuar</button>
+    </div>
+
+    <!-- Página 5: Cierre -->
+    <div id="page5" class="page hidden">
+        <div class="flower-container">
+            <img src="flower.png" alt="Flor" class="flower-img" id="flowerImage">
+            <div class="final-name">Mía Rubí</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
